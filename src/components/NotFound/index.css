@@ -1,0 +1,18 @@
+/* Write your CSS code here */
+.notfound-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 70vh;
+}
+
+.notfound-img {
+  width: 150px;
+}
+
+h1 {
+  font-family: 'Roboto';
+  font-weight: 500;
+  color: #551e53;
+}

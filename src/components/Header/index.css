@@ -1,0 +1,31 @@
+/* Write your CSS code here */
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 15vh;
+  font-family: 'Roboto';
+  color: #12022f;
+  font-weight: bold;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+}
+
+.wave-img {
+  width: 30px;
+  margin-right: 8px;
+}
+
+.nav-links {
+  list-style-type: none;
+  display: flex;
+  gap: 20px;
+  cursor: pointer;
+}
+
+.link {
+  text-decoration: none;
+}
